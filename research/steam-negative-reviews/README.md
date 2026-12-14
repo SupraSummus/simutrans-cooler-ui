@@ -6,7 +6,9 @@ as of 2026-12-14, all languages: 171 reviews, 91 of them in English.
 The texts are not committed;
 `coding.tsv` links each review and holds the codes it got.
 
-Each review was read in full and coded by hand.
+Each review was read in full and coded one at a time
+by an AI assistant (Claude), not by a keyword classifier;
+no person has checked the codes yet.
 A review gets every code it gives evidence for;
 a review with only non-UI complaints
 (AI-generated code controversy, crashes, multiplayer,
@@ -49,7 +51,7 @@ and those things are where the hardcore and newcomer interests meet (see below).
 | `view`     |  2 | 5.1 | cannot see slopes or behind buildings |
 | `select`   |  1 | 191.3 | a click opens the wrong vehicle |
 
-Counts are small and the coding is one reader's;
+Counts are small and the coding is one unchecked AI pass;
 treat the order as rough, the quotes as the evidence.
 
 ## Findings
@@ -236,7 +238,7 @@ Many reviews date from the 2016 Steam launch
 and describe an older version;
 each claim should be checked against the current game
 before it drives a design.
-The coding is one pass by one reader.
+The coding is one pass by an AI assistant, not yet checked by a person.
 
 Next sources worth reading the same way:
 the Simutrans forum's beginner help section

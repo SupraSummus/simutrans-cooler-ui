@@ -11,7 +11,8 @@ so it starts by finding out what each group actually needs.
 ## Research
 
 - [`research/steam-negative-reviews/`](research/steam-negative-reviews/) —
-  all 171 negative Steam reviews, read and coded by hand.
+  all 171 negative Steam reviews, each read and coded one by one
+  by an AI assistant (Claude).
 - [`research/forum-patches-and-projects/`](research/forum-patches-and-projects/) —
   UI work already under way upstream,
   the constraints maintainers have stated,
