@@ -31,6 +31,11 @@ Most current UI work comes from one contributor, victor_18993,
 who joined in mid-2026 and works as a product owner.
 prissi (the maintainer) reviews and often reworks it;
 Roboron, makie, Andarix, ceeac and danivenk join the discussions.
+Roboron, the most outspoken voice for UX work and for reading Steam reviews,
+stepped down on 2026-10-01 as maintainer of Simutrans on Steam
+and as its social media manager (see "A note on AI" below).
+His forum posts quoted here predate that.
+makie expects the Steam presence to go unmaintained again.
 
 ## Already in trunk
 
@@ -162,21 +167,31 @@ because they show a place instead of adding a sentence.
 
 ## A note on AI
 
-Five negative Steam reviews from October 2026 onward
-protest that Simutrans now uses AI-generated code and assets,
-and victor_18993 has posted AI-generated mockups on the forum.
-None of the five names a defect.
-They object on principle:
+Four negative Steam reviews, posted 5 to 23 October 2026,
+protest that Simutrans now uses AI-generated code and assets;
+a fifth, from 2018, has "AI slop code" appended.
+The four follow the Simutrans 125 release of 2026-10-01,
+whose [Steam announcement](https://store.steampowered.com/news/app/434520/view/1845383656384273)
+added an AI disclosure to the store page
+and carried Roboron's statement that he is stepping down over it.
+He calls generative AI "a fundamentally unethical technology":
+trained on stolen content,
+using water and energy that worsen climate change
+and burden communities near data centres,
+and fuelling a financial bubble that raises the price of PC parts.
+On the forum, prissi says he is "with Roboron in a broad sense".
+
+None of the reviews names a defect in the code or the art.
+They object on principle,
+in the terms of that statement:
 "antithetical to the spirit of open-source",
 "cannot recommend on principle" (from a 99-hour player),
-the hardware and resource cost of AI;
-one states the fact alone,
-and one adds "AI slop code" to a review about multiplayer.
+the water and hardware cost of AI.
+So the objection is to AI being used at all,
+and better output will not answer it.
 
-So the objection is to AI being used at all, not to how its output looks,
-and better-looking output will not answer it.
 This project uses an AI assistant,
-and that will meet the same objection from the same people
+and it will meet the same objection from the same people
 whatever the quality of the work.
 How to present that is the maintainer's call.
 The project's rule of deriving each proposal from player evidence
