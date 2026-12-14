@@ -162,12 +162,22 @@ because they show a place instead of adding a sentence.
 
 ## A note on AI
 
-Several recent negative Steam reviews (October 2026 onward)
-are protests against AI-generated code and assets in Simutrans,
+Five negative Steam reviews from October 2026 onward
+protest that Simutrans now uses AI-generated code and assets,
 and victor_18993 has posted AI-generated mockups on the forum.
-Work from this project that looks machine-generated
-will meet that reaction from part of the community.
-That supports this project's starting rule:
-derive each proposal from player evidence
-and the constraints above,
-not from a generic modern-app template.
+None of the five names a defect.
+They object on principle:
+"antithetical to the spirit of open-source",
+"cannot recommend on principle" (from a 99-hour player),
+the hardware and resource cost of AI;
+one states the fact alone,
+and one adds "AI slop code" to a review about multiplayer.
+
+So the objection is to AI being used at all, not to how its output looks,
+and better-looking output will not answer it.
+This project uses an AI assistant,
+and that will meet the same objection from the same people
+whatever the quality of the work.
+How to present that is the maintainer's call.
+The project's rule of deriving each proposal from player evidence
+stands on its own merits, not as a way around that objection.
