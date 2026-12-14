@@ -12,3 +12,7 @@ so it starts by finding out what each group actually needs.
 
 - [`research/steam-negative-reviews/`](research/steam-negative-reviews/) —
   all 171 negative Steam reviews, read and coded by hand.
+- [`research/forum-patches-and-projects/`](research/forum-patches-and-projects/) —
+  UI work already under way upstream,
+  the constraints maintainers have stated,
+  and which Steam findings nobody is working on yet.

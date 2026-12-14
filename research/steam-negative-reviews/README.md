@@ -80,7 +80,10 @@ What the code does today
 (checked against hextrans `main`, which tracks upstream here):
 
 * A depot refused today does give a reason,
-  "Depots must be built on flat dead-end way tiles!".
+  "Depots must be built on flat dead-end way tiles!",
+  and since r12194 construction tools show their rejection reason
+  next to the status bar
+  (see [`../forum-patches-and-projects/`](../forum-patches-and-projects/)).
   The reason is text that arrives after the click.
   The player still has to find a tile that qualifies.
   A depot tool could instead mark the valid tiles
